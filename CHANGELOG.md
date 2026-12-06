@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.0.17] - 2026-12-06
+
+### Changed
+
+Dependency and CI updates merged since v1.0.16, each with green checks:
+
+- ci(dependabot): monatlich und gruppiert (#61)
+- chore(ci): bump the actions group across 1 directory with 5 updates (#55)
+
+---
+
 ## [1.0.16] - 2026-12-05
 
 ### Changed
